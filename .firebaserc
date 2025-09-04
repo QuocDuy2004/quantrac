@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "quantrac-fa725"
+  },
+  "targets": {
+    "quantrac-fa725": {
+      "hosting": {
+        "web": [
+          "quantrac-congthuong"
+        ]
+      }
+    }
+  }
+}
